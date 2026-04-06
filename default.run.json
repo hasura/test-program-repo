@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "dependencies": [],
+  "steps": [
+    {
+      "type": "python",
+      "file": "main.py"
+    }
+  ]
+}
