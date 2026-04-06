@@ -1,3 +1,5 @@
+<!-- Last updated: 2026-04-06 -->
+
 # Instant Meet
 
 Creates an instant Google Meet link using the Google Meet API.
